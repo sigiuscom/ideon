@@ -222,7 +222,7 @@
     "encoding": "^0.1.13",
     "@boxyhq/saml20": "4.3.0",
     "@xmldom/xmldom": "0.9.12",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "minimatch": "^11.0.0",
     "@auth/core": "0.41.3",
     "@opentelemetry/otlp-transformer": "0.303.0",
